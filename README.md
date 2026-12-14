@@ -12,6 +12,8 @@ Clare Lahey prototype: [https://divandconquer.io/clare/](https://divandconquer.i
 
 Julie Vos mobile navigation prototype: [https://divandconquer.io/julievos-mobile-nav/](https://divandconquer.io/julievos-mobile-nav/)
 
+Julie Vos email flows, feedback round 2: [https://divandconquer.io/julievos-email-flows-round-2/](https://divandconquer.io/julievos-email-flows-round-2/)
+
 Petite Penelope holiday collection: [https://divandconquer.io/petite-penelope-holiday/](https://divandconquer.io/petite-penelope-holiday/)
 
 ## Project structure
@@ -21,6 +23,7 @@ Petite Penelope holiday collection: [https://divandconquer.io/petite-penelope-ho
 - `assets/homepage-screenshot.png` - current homepage screenshot used in this README.
 - `clare/` - standalone Clare Lahey prototype and its local assets.
 - `julievos-mobile-nav/` - standalone Julie Vos mobile navigation prototype with embedded assets.
+- `julievos-email-flows-round-2/` - second feedback round for the Julie Vos welcome emails, with desktop and mobile previews.
 - `petite-penelope-holiday/` - standalone Petite Penelope holiday collection page with outfit builder, layout options, and gift guide views.
 - `.nojekyll` - keeps GitHub Pages from running the site through Jekyll.
 
